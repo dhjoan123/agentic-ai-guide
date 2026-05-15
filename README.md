@@ -89,3 +89,5 @@ Always validate critical design decisions, security assumptions, and production 
 
 **Joan Perez**  
 AI leader focused on Agentic AI, Generative AI, enterprise AI products, analytics systems, and production machine learning.
+
+[Linkedin Profile](https://www.linkedin.com/in/joan-p%C3%A9rez-guallar-8751ab10a/)
